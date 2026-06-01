@@ -1,0 +1,10 @@
+[
+  {
+    "user": "Hello",
+    "assistant": "Hello! How can I help you today?"
+  },
+  {
+    "user": "Generate Python API",
+    "assistant": "Sure, generating FastAPI structure."
+  }
+]

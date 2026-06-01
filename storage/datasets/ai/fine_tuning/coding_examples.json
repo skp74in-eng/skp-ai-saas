@@ -1,0 +1,7 @@
+[
+  {
+    "instruction": "Write Python sum function",
+    "input": "add two numbers",
+    "output": "def add(a,b): return a+b"
+  }
+]

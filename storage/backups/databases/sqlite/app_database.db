@@ -1,0 +1,20 @@
+SQLite Binary Database File
+
+Tables:
+
+users
+chats
+memories
+tasks
+plugins
+analytics
+notifications
+logs
+settings
+roles
+permissions
+audit_logs
+workflow_history
+voice_history
+automation_jobs
+api_keys

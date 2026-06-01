@@ -1,0 +1,10 @@
+{
+  "postgres_backup_2026_05_31.sql": {
+    "sha256": "8d7f8e6c4b9d1a2f",
+    "size": 10485760
+  },
+  "postgres_backup_2026_06_01.sql": {
+    "sha256": "f3b7c2a4d8e91f0a",
+    "size": 12582912
+  }
+}

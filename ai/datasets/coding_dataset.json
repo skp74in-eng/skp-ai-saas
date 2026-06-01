@@ -1,0 +1,7 @@
+[
+  {
+    "instruction": "Create login API",
+    "input": "FastAPI JWT Auth",
+    "output": "Secure authentication endpoint generated"
+  }
+]

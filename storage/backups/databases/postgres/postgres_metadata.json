@@ -1,0 +1,9 @@
+{
+  "database": "postgres",
+  "version": "16",
+  "last_backup": "2026-05-31T10:00:00",
+  "backup_type": "full",
+  "total_backups": 15,
+  "compressed": true,
+  "encrypted": true
+}

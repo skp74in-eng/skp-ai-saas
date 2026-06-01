@@ -1,0 +1,6 @@
+Folder PATH listing
+Volume serial number is 000000EF 88C2:D491
+C:\USERS\SKM\SKP-AI\BACKEND\BACKEND
+Invalid path - \USERS\SKM\SKP-AI\BACKEND\BACKEND
+No subfolders exist 
+
